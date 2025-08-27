@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - MKG CAPITAL GROUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="sinyal.html" class="nav-link">Sinyal</a></li>
+                <li class="nav-item"><a href="market.html" class="nav-link">Market</a></li>
+                <li class="nav-item"><a href="tools.html" class="nav-link">Tools</a></li>
+                <li class="nav-item"><a href="komunitas.html" class="nav-link">Komunitas</a></li>
+                <li class="nav-item"><a href="premium.html" class="nav-link">Premium</a></li>
+                <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1 class="page-title">FAQ - Pertanyaan Umum</h1>
+        
+        <div class="education-content">
+            <h3>Pertanyaan Umum</h3>
+            
+            <div class="faq-item">
+                <h4 onclick="toggleFAQ('faq1')">Apa itu MKG CAPITAL GROUP? ▼</h4>
+                <div id="faq1" class="faq-answer">
+                    <p>MKG CAPITAL GROUP adalah komunitas trading profesional yang menyediakan edukasi, sinyal trading, dan support untuk trader semua level. Kami fokus pada risk management dan konsistensi profit.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <h4 onclick="toggleFAQ('faq2')">Bagaimana cara bergabung? ▼</h4>
+                <div id="faq2" class="faq-answer">
+                    <p>Anda bisa bergabung melalui halaman komunitas atau langsung hubungi kami via WhatsApp/Telegram. Prosesnya sederhana dan cepat.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <h4 onclick="toggleFAQ('faq3')">Apakah ada jaminan profit? ▼</h4>
+                <div id="faq3" class="faq-answer">
+                    <p>Trading tidak memiliki jaminan profit. Namun, kami menyediakan tools dan edukasi untuk maximize peluang profit dan minimize risiko.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-content">
+            <h3>Pertanyaan Teknis</h3>
+            
+            <div class="faq-item">
+                <h4 onclick="toggleFAQ('faq4')">Platform trading apa yang didukung? ▼</h4>
+                <div id="faq4" class="faq-answer">
+                    <p>Kami support semua platform: MetaTrader 4/5, TradingView, cTrader, dan platform lainnya. Sinyal kami compatible dengan berbagai platform.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <h4 onclick="toggleFAQ('faq5')">Bagaimana akurasi sinyal trading? ▼</h4>
+                <div id="faq5" class="faq-answer">
+                    <p>Akurasi sinyal kami berkisar 70-85% tergantung market condition. Selalu gunakan proper risk management.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <h4 onclick="toggleFAQ('faq6')">Apakah tersedia mobile app? ▼</h4>
+                <div id="faq6" class="faq-answer">
+                    <p>Website kami fully responsive untuk mobile. Untuk saat ini belum ada dedicated mobile app, tetapi semua fitur accessible via mobile browser.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-content">
+            <h3>Pertanyaan Pembayaran</h3>
+            
+            <div class="faq-item">
+                <h4 onclick="toggleFAQ('faq7')">Metode pembayaran apa yang diterima? ▼</h4>
+                <div id="faq7" class="faq-answer">
+                    <p>Kami terima bank transfer, e-wallet (Gopay/OVO/Dana), credit card, dan crypto (BTC/ETH/USDT).</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <h4 onclick="toggleFAQ('faq8')">Apakah ada refund policy? ▼</h4>
+                <div id="faq8" class="faq-answer">
+                    <p>Kami offer 7-day money back guarantee untuk new members. Syarat dan ketentuan berlaku.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <h4 onclick="toggleFAQ('faq9')">Bagaimana renew subscription? ▼</h4>
+                <div id="faq9" class="faq-answer">
+                    <p>Subscription renew otomatis. Anda bisa cancel kapan saja melalui member area atau hubungi support.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <button class="cta-button" onclick="showPopup('askQuestionPopup')">Ajukan Pertanyaan</button>
+        </div>
+    </main>
+
+    <!-- FAQ Popups -->
+    <div id="askQuestionPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('askQuestionPopup')">&times;</span>
+            <h3>Ajukan Pertanyaan</h3>
+            <p>Punya pertanyaan lain? Silakan tulis di bawah:</p>
+            <textarea placeholder="Tulis pertanyaan Anda di sini..." rows="4"></textarea>
+            <button class="cta-button" onclick="submitQuestion()">Kirim Pertanyaan</button>
+        </div>
+    </div>
+
+    <div id="questionSubmittedPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('questionSubmittedPopup')">&times;</span>
+            <h3>Terima Kasih!</h3>
+            <p>Pertanyaan Anda telah terkirim. Kami akan membalas dalam 24 jam.</p>
+            <p>Email: support@mkgcapitalgroup.com</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function toggleFAQ(id) {
+            const faq = document.getElementById(id);
+            faq.style.display = faq.style.display === 'block' ? 'none' : 'block';
+        }
+
+        function submitQuestion() {
+            const question = document.querySelector('#askQuestionPopup textarea').value;
+            if (question.trim()) {
+                closePopup('askQuestionPopup');
+                setTimeout(() => {
+                    showPopup('questionSubmittedPopup');
+                }, 300);
+            } else {
+                alert('Silakan tulis pertanyaan Anda terlebih dahulu.');
+            }
+        }
+
+        // Initialize FAQ items
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-answer');
+            faqItems.forEach(item => {
+                item.style.display = 'none';
+            });
+        });
+    </script>
+
+    <style>
+        .faq-item {
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 1rem;
+        }
+
+        .faq-item h4 {
+            cursor: pointer;
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            padding: 0.5rem;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+
+        .faq-item h4:hover {
+            background: #e9ecef;
+        }
+
+        .faq-answer {
+            padding: 1rem;
+            background: white;
+            border-radius: 5px;
+            margin-top: 0.5rem;
+            border-left: 4px solid #667eea;
+        }
+    </style>
+</body>
+</html>

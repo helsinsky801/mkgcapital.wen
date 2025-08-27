@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - MKG CAPITAL GROUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1 class="page-title">Quiz Trading</h1>
+        
+        <div class="quiz-container">
+            <h3>Uji Pengetahuan Trading Anda</h3>
+            <p>Pilih kategori quiz yang ingin Anda coba:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Dasar Trading</h4>
+                    <p>Quiz untuk pemula yang baru memulai trading</p>
+                    <button onclick="startQuiz('basic')">Mulai Quiz</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Technical Analysis</h4>
+                    <p>Quiz tentang analisis teknikal dan chart patterns</p>
+                    <button onclick="startQuiz('technical')">Mulai Quiz</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Risk Management</h4>
+                    <p>Quiz tentang manajemen risiko dan money management</p>
+                    <button onclick="startQuiz('risk')">Mulai Quiz</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="quizContainer" class="quiz-container">
+            <!-- Quiz content will be loaded here by JavaScript -->
+        </div>
+
+        <div class="text-center mt-3">
+            <button class="cta-button" onclick="showPopup('quizInfoPopup')">Info Quiz</button>
+        </div>
+    </main>
+
+    <!-- Quiz Info Popup -->
+    <div id="quizInfoPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('quizInfoPopup')">&times;</span>
+            <h3>Informasi Quiz</h3>
+            <p><strong>Jumlah Pertanyaan:</strong> 10-15 pertanyaan per kategori</p>
+            <p><strong>Waktu:</strong> Tidak dibatasi</p>
+            <p><strong>Passing Grade:</strong> 70%</p>
+            <p><strong>Kategori:</strong></p>
+            <ul>
+                <li>Dasar Trading - Level Pemula</li>
+                <li>Technical Analysis - Level Menengah</li>
+                <li>Risk Management - Level Advanced</li>
+            </ul>
+            <p>Selamat mengerjakan!</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        const quizCategories = {
+            basic: [
+                {
+                    question: "Apa yang dimaksud dengan 'Long Position' dalam trading?",
+                    options: [
+                        "Posisi jual",
+                        "Posisi beli",
+                        "Posisi netral", 
+                        "Posisi hedging"
+                    ],
+                    correct: 1
+                },
+                {
+                    question: "Apa fungsi utama dari Stop Loss?",
+                    options: [
+                        "Meningkatkan profit",
+                        "Membatasi kerugian",
+                        "Memperbanyak posisi",
+                        "Analisis teknikal"
+                    ],
+                    correct: 1
+                },
+                {
+                    question: "Apa yang dimaksud dengan 'Leverage'?",
+                    options: [
+                        "Bunga pinjaman",
+                        "Penggunaan modal pinjaman",
+                        "Profit trading",
+                        "Risk management"
+                    ],
+                    correct: 1
+                }
+            ],
+            technical: [
+                {
+                    question: "Apa yang ditunjukkan oleh RSI (Relative Strength Index)?",
+                    options: [
+                        "Volume trading",
+                        "Momentum harga",
+                        "Trend direction",
+                        "Support level"
+                    ],
+                    correct: 1
+                },
+                {
+                    question: "Apa yang dimaksud dengan 'Golden Cross'?",
+                    options: [
+                        "EMA 50 melewati EMA 200 dari bawah",
+                        "EMA 200 melewati EMA 50 dari atas",
+                        "Harga break support",
+                        "Harga break resistance"
+                    ],
+                    correct: 0
+                },
+                {
+                    question: "Apa fungsi Fibonacci Retracement?",
+                    options: [
+                        "Mengukur volume",
+                        "Memprediksi reversal points",
+                        "Menentukan trend",
+                        "Analisis fundamental"
+                    ],
+                    correct: 1
+                }
+            ],
+            risk: [
+                {
+                    question: "Berapa persen maksimal risk yang disarankan per trade?",
+                    options: [
+                        "5% dari modal",
+                        "10% dari modal",
+                        "2% dari modal", 
+                        "Tidak ada batasan"
+                    ],
+                    correct: 2
+                },
+                {
+                    question: "Apa itu Risk/Reward Ratio?",
+                    options: [
+                        "Perbandingan profit dan loss",
+                        "Perbandingan risk dan potential reward",
+                        "Perbandingan modal dan profit",
+                        "Perbandingan trading days"
+                    ],
+                    correct: 1
+                },
+                {
+                    question: "Kapan sebaiknya menambah posisi?",
+                    options: [
+                        "Setiap kali ada sinyal",
+                        "Hanya ketika profit",
+                        "Berdasar risk management plan",
+                        "Ketika market volatile"
+                    ],
+                    correct: 2
+                }
+            ]
+        };
+
+        let currentCategory = '';
+        let currentQuestion = 0;
+        let score = 0;
+
+        function startQuiz(category) {
+            currentCategory = category;
+            currentQuestion = 0;
+            score = 0;
+            loadQuiz();
+        }
+
+        function loadQuiz() {
+            const quizContainer = document.getElementById('quizContainer');
+            const questions = quizCategories[currentCategory];
+            
+            if (currentQuestion >= questions.length) {
+                showQuizResult();
+                return;
+            }
+            
+            const question = questions[currentQuestion];
+            let optionsHTML = '';
+            
+            question.options.forEach((option, index) => {
+                optionsHTML += `
+                    <div class="quiz-option" onclick="selectOption(${index})">
+                        ${option}
+                    </div>
+                `;
+            });
+            
+            quizContainer.innerHTML = `
+                <div class="quiz-question">
+                    <h3>${currentCategory.toUpperCase()} - Pertanyaan ${currentQuestion + 1}/${questions.length}</h3>
+                    <p>${question.question}</p>
+                </div>
+                <div class="quiz-options">
+                    ${optionsHTML}
+                </div>
+                <button onclick="nextQuestion()" class="cta-button">Lanjut</button>
+            `;
+        }
+
+        function selectOption(optionIndex) {
+            const options = document.querySelectorAll('.quiz-option');
+            options.forEach(opt => opt.classList.remove('selected'));
+            options[optionIndex].classList.add('selected');
+        }
+
+        function nextQuestion() {
+            const selectedOption = document.querySelector('.quiz-option.selected');
+            if (!selectedOption) {
+                alert('Pilih jawaban terlebih dahulu!');
+                return;
+            }
+            
+            const selectedIndex = Array.from(document.querySelectorAll('.quiz-option')).indexOf(selectedOption);
+            const questions = quizCategories[currentCategory];
+            
+            if (selectedIndex === questions[currentQuestion].correct) {
+                score++;
+            }
+            
+            currentQuestion++;
+            loadQuiz();
+        }
+
+        function showQuizResult() {
+            const quizContainer = document.getElementById('quizContainer');
+            const questions = quizCategories[currentCategory];
+            const percentage = Math.round((score / questions.length) * 100);
+            let message = '';
+            
+            if (percentage >= 80) {
+                message = 'Excellent! Anda sangat menguasai materi.';
+            } else if (percentage >= 60) {
+                message = 'Good! Pemahaman Anda cukup baik.';
+            } else {
+                message = 'Perlu belajar lagi. Practice makes perfect!';
+            }
+            
+            quizContainer.innerHTML = `
+                <div class="quiz-result">
+                    <h3>Hasil Quiz ${currentCategory.toUpperCase()}</h3>
+                    <p>Skor: ${score}/${questions.length}</p>
+                    <p>Persentase: ${percentage}%</p>
+                    <p>${message}</p>
+                    <button onclick="startQuiz('${currentCategory}')" class="cta-button">Coba Lagi</button>
+                    <button onclick="location.reload()" class="cta-button">Kembali ke Menu</button>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>

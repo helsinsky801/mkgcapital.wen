@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sinyal Trading - MKG CAPITAL GROUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="sinyal.html" class="nav-link">Sinyal</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1 class="page-title">Sinyal Trading</h1>
+        
+        <div class="education-content">
+            <h3>Sinyal Trading Harian</h3>
+            <p>Update sinyal trading untuk hari ini:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>EUR/USD</h4>
+                    <p><strong>Direction:</strong> BUY</p>
+                    <p><strong>Entry:</strong> 1.0850</p>
+                    <p><strong>Stop Loss:</strong> 1.0820</p>
+                    <p><strong>Take Profit:</strong> 1.0900</p>
+                    <button onclick="showPopup('eurusdPopup')">Detail</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>GBP/USD</h4>
+                    <p><strong>Direction:</strong> SELL</p>
+                    <p><strong>Entry:</strong> 1.2650</p>
+                    <p><strong>Stop Loss:</strong> 1.2680</p>
+                    <p><strong>Take Profit:</strong> 1.2580</p>
+                    <button onclick="showPopup('gbpusdPopup')">Detail</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>USD/JPY</h4>
+                    <p><strong>Direction:</strong> BUY</p>
+                    <p><strong>Entry:</strong> 145.50</p>
+                    <p><strong>Stop Loss:</strong> 145.00</p>
+                    <p><strong>Take Profit:</strong> 146.50</p>
+                    <button onclick="showPopup('usdjpyPopup')">Detail</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <button class="cta-button" onclick="showPopup('signalInfoPopup')">Cara Menggunakan Sinyal</button>
+        </div>
+    </main>
+
+    <!-- Signal Popups -->
+    <div id="eurusdPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('eurusdPopup')">&times;</span>
+            <h3>EUR/USD Signal</h3>
+            <p><strong>Timeframe:</strong> H1</p>
+            <p><strong>Strategy:</strong> Trend Following</p>
+            <p><strong>Confidence:</strong> 75%</p>
+            <p><strong>Reason:</strong> Bullish divergence on RSI, break above resistance</p>
+        </div>
+    </div>
+
+    <div id="gbpusdPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('gbpusdPopup')">&times;</span>
+            <h3>GBP/USD Signal</h3>
+            <p><strong>Timeframe:</strong> H4</p>
+            <p><strong>Strategy:</strong> Reversal</p>
+            <p><strong>Confidence:</strong> 70%</p>
+            <p><strong>Reason:</strong> Overbought on daily, resistance level hold</p>
+        </div>
+    </div>
+
+    <div id="usdjpyPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('usdjpyPopup')">&times;</span>
+            <h3>USD/JPY Signal</h3>
+            <p><strong>Timeframe:</strong> D1</p>
+            <p><strong>Strategy:</strong> Breakout</p>
+            <p><strong>Confidence:</strong> 80%</p>
+            <p><strong>Reason:</strong> Strong bullish momentum, BOJ policy support</p>
+        </div>
+    </div>
+
+    <div id="signalInfoPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('signalInfoPopup')">&times;</span>
+            <h3>Cara Menggunakan Sinyal Trading</h3>
+            <p><strong>1. Risk Management:</strong> Gunakan max 2% risk per trade</p>
+            <p><strong>2. Konfirmasi:</strong> Selalu konfirmasi dengan analisis sendiri</p>
+            <p><strong>3. Timing:</strong> Entry sesuai waktu yang ditentukan</p>
+            <p><strong>4. Review:</strong> Evaluasi hasil trading secara berkala</p>
+            <p><strong>Disclaimer:</strong> Trading mengandung risiko, pastikan Anda memahami risiko yang ada</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

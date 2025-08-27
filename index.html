@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MKG CAPITAL GROUP - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Selamat Datang di MKG CAPITAL GROUP</h1>
+                <p>Komunitas Trading Terdepan dengan Strategi Unggulan</p>
+                <button class="cta-button" onclick="showPopup('welcomePopup')">Mulai Sekarang</button>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>Layanan Kami</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Analisis Pasar</h3>
+                    <p>Analisis pasar real-time dengan data terkini</p>
+                    <button onclick="showPopup('analysisPopup')">Pelajari</button>
+                </div>
+                <div class="feature-card">
+                    <h3>Edukasi Trading</h3>
+                    <p>Materi pembelajaran untuk semua level trader</p>
+                    <button onclick="showPopup('educationPopup')">Mulai Belajar</button>
+                </div>
+                <div class="feature-card">
+                    <h3>Komunitas</h3>
+                    <p>Bergabung dengan trader berpengalaman</p>
+                    <button onclick="showPopup('communityPopup')">Gabung</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Popups -->
+    <div id="welcomePopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('welcomePopup')">&times;</span>
+            <h3>Selamat Datang!</h3>
+            <p>Terima kasih telah bergabung dengan MKG CAPITAL GROUP. Mari mulai perjalanan trading Anda!</p>
+        </div>
+    </div>
+
+    <div id="analysisPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('analysisPopup')">&times;</span>
+            <h3>Analisis Pasar</h3>
+            <p>Kami menyediakan analisis pasar komprehensif untuk membantu keputusan trading Anda.</p>
+        </div>
+    </div>
+
+    <div id="educationPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('educationPopup')">&times;</span>
+            <h3>Edukasi Trading</h3>
+            <p>Pelajari strategi trading dari dasar hingga advanced dengan mentor berpengalaman.</p>
+        </div>
+    </div>
+
+    <div id="communityPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('communityPopup')">&times;</span>
+            <h3>Komunitas</h3>
+            <p>Bergabunglah dengan komunitas trader profesional dan tingkatkan skill trading Anda.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

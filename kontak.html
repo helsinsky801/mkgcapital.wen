@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - MKG CAPITAL GROUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1 class="page-title">Hubungi Kami saja untuk bergabung ke grup whatsap dan belajar bersama dengan kami</h1>
+        
+        <div class="contact-form">
+            <h3>Kirim Pesan</h3>
+            <form onsubmit="return validateForm()">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Subjek</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Pesan</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                
+                <button type="submit" class="cta-button">Kirim Pesan</button>
+            </form>
+        </div>
+            
+            <div class="feature-card">
+                <h3>Telepon</h3>
+                <p> +62 851 5611 6897</p>
+                <button onclick="showPopup('phonePopup')">Info Telepon</button>
+            </div>
+            
+            <div class="feature-card">
+                <h3>Alamat</h3>
+                <p>kecamatan menukung kota</p>
+                <button onclick="showPopup('addressPopup')">Lihat Peta</button>
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <button class="cta-button" onclick="showPopup('emergencyPopup')">Kontak Darurat</button>
+        </div>
+    </main>
+
+    <!-- Contact Popups -->
+    </div>
+
+    <div id="phonePopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('phonePopup')">&times;</span>
+            <h3>Informasi Telepon</h3>
+            <p><strong>WhatsApp:</strong> +62 851 5611 6897</p>
+            <p><strong>Telegram:</strong> awenhelsins@gmail.com</p>
+            <p><strong>Jam Operasional:</strong> Senin-Jumat, 09:00-18:00 WIB</p>
+        </div>
+    </div>
+
+    <div id="addressPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('addressPopup')">&times;</span>
+            <h3>Alamat Kantor</h3>
+            <p><strong>Alamat:</strong></p>
+            <p>MKG CAPITAL GROUP</p>
+            <p>kecamatan menukung kabupaten melawi kalimantan barat</p>
+            <p>Indonesia</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function validateForm() {
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const subject = document.getElementById('subject').value.trim();
+            const message = document.getElementById('message').value.trim();
+            
+            if (!name) {
+                alert('Nama harus diisi!');
+                return false;
+            }
+            
+            if (!email) {
+                alert('Email harus diisi!');
+                return false;
+            }
+            
+            if (!email.includes('@')) {
+                alert('Format email tidak valid!');
+                return false;
+            }
+            
+            if (!subject) {
+                alert('Subjek harus diisi!');
+                return false;
+            }
+            
+            if (!message) {
+                alert('Pesan harus diisi!');
+                return false;
+            }
+            
+            alert('Pesan berhasil dikirim! Terima kasih atas kontribusi Anda.');
+            return true;
+        }
+    </script>
+</body>
+</html>

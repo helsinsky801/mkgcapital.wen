@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategi - MKG CAPITAL GROUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1 class="page-title">Strategi Trading</h1>
+        
+        <div class="education-content">
+            <h3>Strategi Dasar</h3>
+            <h4>1. Trend Following</h4>
+            <p>Mengikuti arah trend pasar yang sedang berlangsung. Beli saat harga naik, jual saat harga turun.</p>
+            <button onclick="showPopup('trendPopup')">Pelajari Lebih Lanjut</button>
+            
+            <h4>2. Support dan Resistance</h4>
+            <p>Mengidentifikasi level-level penting dimana harga cenderung berbalik arah.</p>
+            <button onclick="showPopup('supportResistancePopup')">Pelajari Lebih Lanjut</button>
+        </div>
+
+        <div class="education-content">
+            <h3>Strategi Menengah</h3>
+            <h4>3. Breakout Trading</h4>
+            <p>Memanfaatkan pergerakan harga yang terjadi setelah menembus level support atau resistance.</p>
+            <button onclick="showPopup('breakoutPopup')">Pelajari Lebih Lanjut</button>
+            
+            <h4>4. Range Trading</h4>
+            <p>Trading dalam kisaran harga tertentu, membeli di support dan menjual di resistance.</p>
+            <button onclick="showPopup('rangePopup')">Pelajari Lebih Lanjut</button>
+        </div>
+
+        <div class="education-content">
+            <h3>Strategi Lanjutan</h3>
+            <h4>5. Scalping</h4>
+            <p>Strategi jangka pendek yang bertujuan untuk mendapatkan keuntungan kecil dari pergerakan harga yang cepat.</p>
+            <button onclick="showPopup('scalpingPopup')">Pelajari Lebih Lanjut</button>
+            
+            <h4>6. Position Trading</h4>
+            <p>Strategi jangka panjang yang berfokus pada tren pasar yang lebih besar.</p>
+            <button onclick="showPopup('positionPopup')">Pelajari Lebih Lanjut</button>
+        </div>
+
+        <div class="text-center mt-3">
+            <button class="cta-button" onclick="showPopup('strategyOverviewPopup')">Lihat Semua Strategi</button>
+        </div>
+    </main>
+
+    <!-- Strategy Popups -->
+    <div id="trendPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('trendPopup')">&times;</span>
+            <h3>Trend Following</h3>
+            <p><strong>Durasi:</strong> 2 minggu</p>
+            <p><strong>Level:</strong> Dasar</p>
+            <p><strong>Materi:</strong></p>
+            <ul>
+                <li>Identifikasi trend</li>
+                <li>Entry dan exit points</li>
+                <li>Penggunaan indikator trend</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="supportResistancePopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('supportResistancePopup')">&times;</span>
+            <h3>Support dan Resistance</h3>
+            <p><strong>Durasi:</strong> 1 minggu</p>
+            <p><strong>Level:</strong> Dasar</p>
+            <p><strong>Materi:</strong></p>
+            <ul>
+                <li>Menentukan level support dan resistance</li>
+                <li>Strategi trading berdasarkan level ini</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="breakoutPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('breakoutPopup')">&times;</span>
+            <h3>Breakout Trading</h3>
+            <p><strong>Durasi:</strong> 3 minggu</p>
+            <p><strong>Level:</strong> Menengah</p>
+            <p><strong>Materi:</strong></p>
+            <ul>
+                <li>Identifikasi breakout</li>
+                <li>Entry dan exit strategies</li>
+                <li>Manajemen risiko dalam breakout</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="rangePopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('rangePopup')">&times;</span>
+            <h3>Range Trading</h3>
+            <p><strong>Durasi:</strong> 2 minggu</p>
+            <p><strong>Level:</strong> Menengah</p>
+            <p><strong>Materi:</strong></p>
+            <ul>
+                <li>Identifikasi range market</li>
+                <li>Strategi entry dan exit</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="scalpingPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('scalpingPopup')">&times;</span>
+            <h3>Scalping</h3>
+            <p><strong>Durasi:</strong> 4 minggu</p>
+            <p><strong>Level:</strong> Lanjutan</p>
+            <p><strong>Materi:</strong></p>
+            <ul>
+                <li>Strategi scalping yang efektif</li>
+                <li>Manajemen risiko dalam scalping</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="positionPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('positionPopup')">&times;</span>
+            <h3>Position Trading</h3>
+            <p><strong>Durasi:</strong> 3 minggu</p>
+            <p><strong>Level:</strong> Lanjutan</p>
+            <p><strong>Materi:</strong></p>
+            <ul>
+                <li>Strategi jangka panjang</li>
+                <li>Analisis fundamental dan teknikal</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="strategyOverviewPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('strategyOverviewPopup')">&times;</span>
+            <h3>Strategi Trading Lengkap</h3>
+            <p><strong>Total Durasi:</strong> 14 minggu</p>
+            <p><strong>Level:</strong> Dasar sampai Lanjutan</p>
+            <p><strong>Includes:</strong></p>
+            <ul>
+                <li>6 modul lengkap</li>
+                <li>Video tutorials</li>
+                <li>Live sessions</li>
+                <li>Community access</li>
+                <li>Lifetime updates</li>
+            </ul>
+            <button class="cta-button" onclick="closePopup('strategyOverviewPopup')">Daftar Sekarang</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

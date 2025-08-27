@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - MKG CAPITAL GROUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="sinyal.html" class="nav-link">Sinyal</a></li>
+                <li class="nav-item"><a href="market.html" class="nav-link">Market</a></li>
+                <li class="nav-item"><a href="tools.html" class="nav-link">Tools</a></li>
+                <li class="nav-item"><a href="komunitas.html" class="nav-link">Komunitas</a></li>
+                <li class="nav-item"><a href="premium.html" class="nav-link">Premium</a></li>
+                <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li class="nav-item"><a href="sukses.html" class="nav-link">Kisah Sukses</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1 class="page-title">Blog Trading</h1>
+        
+        <div class="education-content">
+            <h3>Artikel Terbaru</h3>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>5 Kesalahan Trading Pemula</h4>
+                    <p><strong>Penulis:</strong> Awen - Head Analyst</p>
+                    <p><strong>Kategori:</strong> Edukasi</p>
+                    <p>Pelajari kesalahan umum yang dilakukan trader pemula...</p>
+                    <button onclick="showPopup('article1Popup')">Baca Selengkapnya</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Analisis Market Minggu Ini</h4>
+                    <p><strong>Penulis:</strong> Noven - Market Researcher</p>
+                    <p><strong>Kategori:</strong> Market Analysis</p>
+                    <p>Update terkini pergerakan pasar dan peluang trading...</p>
+                    <button onclick="showPopup('article2Popup')">Baca Selengkapnya</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Risk Management Strategy</h4>
+                    <p><strong>Penulis:</strong> Yongki - Risk Manager</p>
+                    <p><strong>Kategori:</strong> Strategy</p>
+                    <p>Bagaimana mengelola risiko dengan efektif...</p>
+                    <button onclick="showPopup('article3Popup')">Baca Selengkapnya</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-content">
+            <h3>Kategori Artikel</h3>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Edukasi Trading</h4>
+                    <p>Artikel untuk pemula sampai advanced</p>
+                    <p>20+ articles available</p>
+                    <button onclick="showPopup('eduCategoryPopup')">Jelajahi</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Market Analysis</h4>
+                    <p>Analisis harian dan mingguan</p>
+                    <p>Real-time market insights</p>
+                    <button onclick="showPopup('marketCategoryPopup')">Jelajahi</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Trading Psychology</h4>
+                    <p>Mental dan emotional control</p>
+                    <p>15+ psychology articles</p>
+                    <button onclick="showPopup('psychCategoryPopup')">Jelajahi</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-content">
+            <h3>Popular Posts</h3>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>How to Read Candlestick</h4>
+                    <p><strong>Views:</strong> 5,230</p>
+                    <p><strong>Rating:</strong> ⭐⭐⭐⭐⭐</p>
+                    <button onclick="showPopup('popular1Popup')">Baca</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Fibonacci Mastery</h4>
+                    <p><strong>Views:</strong> 3,890</p>
+                    <p><strong>Rating:</strong> ⭐⭐⭐⭐☆</p>
+                    <button onclick="showPopup('popular2Popup')">Baca</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Trading Plan Template</h4>
+                    <p><strong>Views:</strong> 4,560</p>
+                    <p><strong>Rating:</strong> ⭐⭐⭐⭐⭐</p>
+                    <button onclick="showPopup('popular3Popup')">Baca</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <button class="cta-button" onclick="showPopup('subscribePopup')">Subscribe Blog</button>
+        </div>
+    </main>
+
+    <!-- Blog Popups -->
+    <div id="article1Popup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('article1Popup')">&times;</span>
+            <h3>5 Kesalahan Trading Pemula</h3>
+            <p><strong>Penulis:</strong> Awen - Head Analyst</p>
+            <p><strong>Tanggal:</strong> 15 Januari 2024</p>
+            <p><strong>Konten:</strong></p>
+            <p>1. <strong>Overtrading</strong> - Terlalu banyak open position tanpa analisis yang tepat</p>
+            <p>2. <strong>No Stop Loss</strong> - Trading tanpa risk management</p>
+            <p>3. <strong>Emotional Trading</strong> - FOMO dan revenge trading</p>
+            <p>4. <strong>Ignoring Fundamentals</strong> - Hanya fokus technical analysis</p>
+            <p>5. <strong>No Trading Plan</strong> - Trading tanpa rencana yang jelas</p>
+        </div>
+    </div>
+
+    <div id="subscribePopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('subscribePopup')">&times;</span>
+            <h3>Subscribe Blog</h3>
+            <p>Dapatkan artikel terbaru langsung ke email Anda:</p>
+            <input type="email" placeholder="Email Anda" style="width: 100%; padding: 0.5rem; margin: 0.5rem 0;">
+            <button class="cta-button" onclick="subscribeBlog()">Subscribe</button>
+        </div>
+    </div>
+
+    <div id="subscribedPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('subscribedPopup')">&times;</span>
+            <h3>Terima Kasih!</h3>
+            <p>Anda telah berhasil subscribe blog MKG CAPITAL GROUP.</p>
+            <p>Artikel terbaru akan dikirim ke email Anda.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function subscribeBlog() {
+            const email = document.querySelector('#subscribePopup input').value;
+            if (email && email.includes('@')) {
+                closePopup('subscribePopup');
+                setTimeout(() => {
+                    showPopup('subscribedPopup');
+                }, 300);
+            } else {
+                alert('Silakan masukkan email yang valid.');
+            }
+        }
+    </script>
+</body>
+</html>

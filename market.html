@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Analysis - MKG CAPITAL GROUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="sinyal.html" class="nav-link">Sinyal</a></li>
+                <li class="nav-item"><a href="market.html" class="nav-link">Market</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1 class="page-title">Analisis Pasar</h1>
+        
+        <div class="education-content">
+            <h3>Market Overview</h3>
+            <p>Update terkini kondisi pasar finansial global:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Forex</h4>
+                    <p><strong>USD:</strong> Mixed, awaiting Fed decision</p>
+                    <p><strong>EUR:</strong> Stable, ECB hawkish stance</p>
+                    <p><strong>JPY:</strong> Weak, BOJ intervention watch</p>
+                    <button onclick="showPopup('forexPopup')">Detail Forex</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Crypto</h4>
+                    <p><strong>BTC:</strong> Consolidating at $42K</p>
+                    <p><strong>ETH:</strong> Strong, upgrade anticipation</p>
+                    <p><strong>Altcoins:</strong> Selective strength</p>
+                    <button onclick="showPopup('cryptoPopup')">Detail Crypto</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Stocks</h4>
+                    <p><strong>US:</strong> Tech rally continues</p>
+                    <p><strong>Asia:</strong> Mixed, China concerns</p>
+                    <p><strong>EU:</strong> Energy sector strong</p>
+                    <button onclick="showPopup('stocksPopup')">Detail Stocks</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-content">
+            <h3>Economic Calendar</h3>
+            <p>Event penting minggu ini:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Hari Ini</h4>
+                    <p><strong>14:30 GMT:</strong> US CPI Data</p>
+                    <p><strong>16:00 GMT:</strong> Fed Speech</p>
+                    <button onclick="showPopup('todayPopup')">Lihat Detail</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Besok</h4>
+                    <p><strong>12:30 GMT:</strong> UK GDP</p>
+                    <p><strong>15:00 GMT:</strong> ECB Decision</p>
+                    <button onclick="showPopup('tomorrowPopup')">Lihat Detail</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Minggu Depan</h4>
+                    <p><strong>NFP Data:</strong> Friday</p>
+                    <p><strong>BOJ Meeting:</strong> Wednesday</p>
+                    <button onclick="showPopup('nextweekPopup')">Lihat Detail</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <button class="cta-button" onclick="showPopup('analysisPopup')">Request Analysis</button>
+        </div>
+    </main>
+
+    <!-- Market Popups -->
+    <div id="forexPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('forexPopup')">&times;</span>
+            <h3>Forex Market Analysis</h3>
+            <p><strong>USD Index:</strong> 103.50, +0.2%</p>
+            <p><strong>Key Pairs:</strong></p>
+            <ul>
+                <li>EUR/USD: 1.0850, range-bound</li>
+                <li>GBP/USD: 1.2650, bearish bias</li>
+                <li>USD/JPY: 145.50, bullish</li>
+            </ul>
+            <p><strong>Outlook:</strong> USD strength on rate expectations</p>
+        </div>
+    </div>
+
+    <div id="cryptoPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('cryptoPopup')">&times;</span>
+            <h3>Crypto Market Analysis</h3>
+            <p><strong>Total Cap:</strong> $1.65T, stable</p>
+            <p><strong>Top Movers:</strong></p>
+            <ul>
+                <li>BTC: $42,100, +1.5%</li>
+                <li>ETH: $2,250, +2.1%</li>
+                <li>BNB: $310, -0.5%</li>
+            </ul>
+            <p><strong>Outlook:</strong> Consolidation before next move</p>
+        </div>
+    </div>
+
+    <div id="stocksPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('stocksPopup')">&times;</span>
+            <h3>Stock Market Analysis</h3>
+            <p><strong>US Indices:</strong></p>
+            <ul>
+                <li>SPX: 4,800, +0.8%</li>
+                <li>NASDAQ: 16,800, +1.2%</li>
+                <li>DOW: 38,000, +0.5%</li>
+            </ul>
+            <p><strong>Sectors:</strong> Tech leading, Energy weak</p>
+            <p><strong>Outlook:</strong> Earnings season focus</p>
+        </div>
+    </div>
+
+    <div id="todayPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('todayPopup')">&times;</span>
+            <h3>Today's Events</h3>
+            <p><strong>14:30 GMT - US CPI:</strong> Expected 3.1%</p>
+            <p><strong>16:00 GMT - Fed Speech:</strong> Powell testimony</p>
+            <p><strong>Impact:</strong> High volatility expected</p>
+        </div>
+    </div>
+
+    <div id="tomorrowPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('tomorrowPopup')">&times;</span>
+            <h3>Tomorrow's Events</h3>
+            <p><strong>12:30 GMT - UK GDP:</strong> Expected 0.2%</p>
+            <p><strong>15:00 GMT - ECB Decision:</strong> Rates unchanged</p>
+            <p><strong>Impact:</strong> Moderate to high</p>
+        </div>
+    </div>
+
+    <div id="nextweekPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('nextweekPopup')">&times;</span>
+            <h3>Next Week Events</h3>
+            <p><strong>NFP Data:</strong> Friday, expected 180K</p>
+            <p><strong>BOJ Meeting:</strong> Wednesday, policy decision</p>
+            <p><strong>Impact:</strong> Major market moves expected</p>
+        </div>
+    </div>
+
+    <div id="analysisPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('analysisPopup')">&times;</span>
+            <h3>Request Custom Analysis</h3>
+            <p>Butuh analisis khusus untuk pair atau asset tertentu?</p>
+            <p>Hubungi kami melalui halaman kontak atau:</p>
+            <p><strong>Email:</strong> analysis@mkgcapitalgroup.com</p>
+            <p><strong>Response:</strong> Within 24 hours</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anggota - MKG CAPITAL GROUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1 class="page-title">Anggota Kami</h1>
+        
+        <div class="member-grid">
+            <!-- Awen -->
+            <div class="member-card">
+                <h3>Awen</h3>
+                <p><strong>Posisi:</strong> Head Analyst</p>
+                <p><strong>Spesialisasi:</strong> Technical Analysis, Price Action</p>
+                <p><strong>Pengalaman:</strong> 5+ tahun trading forex dan crypto</p>
+                <p><strong>Keahlian:</strong> Pattern recognition, Risk management</p>
+                <button onclick="showMemberPopup('awenPopup')">Profil Lengkap</button>
+            </div>
+
+            <!-- Yongki -->
+            <div class="member-card">
+                <h3>Yongki</h3>
+                <p><strong>Posisi:</strong> Risk Manager</p>
+                <p><strong>Spesialisasi:</strong> Money Management, Portfolio Optimization</p>
+                <p><strong>Pengalaman:</strong> 4+ tahun fund management</p>
+                <p><strong>Keahlian:</strong> Position sizing, Drawdown control</p>
+                <button onclick="showMemberPopup('yongkiPopup')">Profil Lengkap</button>
+            </div>
+
+            <!-- Deo -->
+            <div class="member-card">
+                <h3>Deo</h3>
+                <p><strong>Posisi:</strong> Trading Educator</p>
+                <p><strong>Spesialisasi:</strong> Beginner Education, Mentorship</p>
+                <p><strong>Pengalaman:</strong> 3+ tahun teaching trading</p>
+                <p><strong>Keahlian:</strong> Course development, Live coaching</p>
+                <button onclick="showMemberPopup('deoPopup')">Profil Lengkap</button>
+            </div>
+
+            <!-- Noven -->
+            <div class="member-card">
+                <h3>Noven</h3>
+                <p><strong>Posisi:</strong> Market Researcher</p>
+                <p><strong>Spesialisasi:</strong> Fundamental Analysis, News Trading</p>
+                <p><strong>Pengalaman:</strong> 4+ tahun market research</p>
+                <p><strong>Keahlian:</strong> Economic calendar, News impact analysis</p>
+                <button onclick="showMemberPopup('novenPopup')">Profil Lengkap</button>
+            </div>
+
+            <!-- Reno -->
+            <div class="member-card">
+                <h3>Reno</h3>
+                <p><strong>Posisi:</strong> Technical Developer</p>
+                <p><strong>Spesialisasi:</strong> Algorithmic Trading, Indicators</p>
+                <p><strong>Pengalaman:</strong> 3+ tahun coding trading systems</p>
+                <p><strong>Keahlian:</strong> MT4/MT5 programming, Python</p>
+                <button onclick="showMemberPopup('renoPopup')">Profil Lengkap</button>
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <button class="cta-button" onclick="showPopup('joinPopup')">Gabung dengan Kami</button>
+        </div>
+    </main>
+
+    <!-- Member Popups -->
+    <div id="awenPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('awenPopup')">&times;</span>
+            <h3>Awen - Head Analyst</h3>
+            <p><strong>Specialization:</strong> Technical Analysis Expert</p>
+            <p><strong>Trading Style:</strong> Swing Trading, Position Trading</p>
+            <p><strong>Favorite Tools:</strong> Fibonacci, Moving Averages, RSI</p>
+            <p><strong>Quote:</strong> "The trend is your friend until it ends."</p>
+            <p><strong>Success Rate:</strong> 72% profitable trades</p>
+        </div>
+    </div>
+
+    <div id="yongkiPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('yongkiPopup')">&times;</span>
+            <h3>Yongki - Risk Manager</h3>
+            <p><strong>Specialization:</strong> Capital Preservation</p>
+            <p><strong>Risk Philosophy:</strong> Never risk more than 2% per trade</p>
+            <p><strong>Tools:</strong> Risk/Reward calculator, Position size calculator</p>
+            <p><strong>Quote:</strong> "Preserve capital first, profits will follow."</p>
+            <p><strong>Max Drawdown:</strong> Never exceeded 15%</p>
+        </div>
+    </div>
+
+    <div id="deoPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('deoPopup')">&times;</span>
+            <h3>Deo - Trading Educator</h3>
+            <p><strong>Specialization:</strong> Beginner Education</p>
+            <p><strong>Teaching Style:</strong> Step-by-step, Practical approach</p>
+            <p><strong>Courses:</strong> Trading Fundamentals, Chart Reading, Psychology</p>
+            <p><strong>Quote:</strong> "Anyone can learn to trade with proper guidance."</p>
+            <p><strong>Students:</strong> 200+ successful traders trained</p>
+        </div>
+    </div>
+
+    <div id="novenPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('novenPopup')">&times;</span>
+            <h3>Noven - Market Researcher</h3>
+            <p><strong>Specialization:</strong> Fundamental Analysis</p>
+            <p><strong>Research Focus:</strong> Economic indicators, Central bank policies</p>
+            <p><strong>Tools:</strong> Economic calendar, News feeds, Sentiment analysis</p>
+            <p><strong>Quote:</strong> "Understand the why behind the price movement."</p>
+            <p><strong>Accuracy:</strong> 85% on major news predictions</p>
+        </div>
+    </div>
+
+    <div id="renoPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('renoPopup')">&times;</span>
+            <h3>Reno - Technical Developer</h3>
+            <p><strong>Specialization:</strong> Algorithmic Trading</p>
+            <p><strong>Technologies:</strong> MQL4, MQL5, Python, JavaScript</p>
+            <p><strong>Projects:</strong> Custom indicators, EA development, Backtesting systems</p>
+            <p><strong>Quote:</strong> "Let the algorithms do the hard work."</p>
+            <p><strong>Systems:</strong> 10+ profitable trading algorithms</p>
+        </div>
+    </div>
+
+    <div id="joinPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('joinPopup')">&times;</span>
+            <h3>Bergabung dengan MKG CAPITAL GROUP</h3>
+            <p>Kami selalu mencari talenta-talenta baru yang passionate tentang trading. Jika Anda memiliki:</p>
+            <ul>
+                <li>Pengalaman trading minimum 1 tahun</li>
+                <li>Disiplin dalam risk management</li>
+                <li>Kemauan untuk belajar dan berbagi</li>
+                <li>Komitmen jangka panjang</li>
+            </ul>
+            <p>Silakan hubungi kami melalui halaman kontak!</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function showMemberPopup(popupId) {
+            showPopup(popupId);
+        }
+    </script>
+</body>
+</html>

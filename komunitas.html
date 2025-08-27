@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komunitas - MKG CAPITAL GROUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="sinyal.html" class="nav-link">Sinyal</a></li>
+                <li class="nav-item"><a href="market.html" class="nav-link">Market</a></li>
+                <li class="nav-item"><a href="tools.html" class="nav-link">Tools</a></li>
+                <li class="nav-item"><a href="komunitas.html" class="nav-link">Komunitas</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1 class="page-title">Komunitas Trading</h1>
+        
+        <div class="education-content">
+            <h3>Bergabung dengan Komunitas</h3>
+            <p>MKG CAPITAL GROUP memiliki komunitas trader yang aktif dan supportive:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Telegram Group</h4>
+                    <p>Diskusi real-time, sinyal, dan analisis</p>
+                    <p><strong>Members:</strong> 500+ active traders</p>
+                    <button onclick="showPopup('telegramPopup')">Join Group</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Discord Server</h4>
+                    <p>Voice channels, webinars, dan coaching</p>
+                    <p><strong>Members:</strong> 300+ traders</p>
+                    <button onclick="showPopup('discordPopup')">Join Discord</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Weekly Meetup</h4>
+                    <p>Pertemuan online mingguan</p>
+                    <p><strong>Schedule:</strong> Every Saturday</p>
+                    <button onclick="showPopup('meetupPopup')">Info Meetup</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-content">
+            <h3>Fitur Komunitas</h3>
+            <p>Apa yang Anda dapatkan di komunitas kami:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Live Trading</h4>
+                    <p>Watch experienced traders in action</p>
+                    <p>Real-time market analysis</p>
+                    <button onclick="showPopup('liveTradingPopup')">Detail</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Q&A Sessions</h4>
+                    <p>Tanya jawab dengan expert traders</p>
+                    <p>Personal coaching available</p>
+                    <button onclick="showPopup('qaPopup')">Detail</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Market Updates</h4>
+                    <p>Daily market analysis updates</p>
+                    <p>Breaking news alerts</p>
+                    <button onclick="showPopup('updatesPopup')">Detail</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-content">
+            <h3>Testimoni Anggota</h3>
+            <p>Apa kata anggota komunitas kami:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Budi - Jakarta</h4>
+                    <p>"Sejak join komunitas, profit konsisten 15% per bulan!"</p>
+                    <p><strong>Member since:</strong> 2022</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Sari - Bandung</h4>
+                    <p>"Support system yang amazing, tidak trading sendirian lagi"</p>
+                    <p><strong>Member since:</strong> 2023</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Rudi - Surabaya</h4>
+                    <p>"Edukasi dari mentor sangat membantu perkembangan trading"</p>
+                    <p><strong>Member since:</strong> 2021</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <button class="cta-button" onclick="showPopup('joinCommunityPopup')">Gabung Sekarang</button>
+        </div>
+    </main>
+
+    <!-- Community Popups -->
+    <div id="telegramPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('telegramPopup')">&times;</span>
+            <h3>Telegram Group</h3>
+            <p><strong>Link:</strong> t.me/mkgcapitalgroup</p>
+            <p><strong>Members:</strong> 500+ active traders</p>
+            <p><strong>Content:</strong></p>
+            <ul>
+                <li>Real-time signals</li>
+                <li>Market analysis</li>
+                <li>Q&A with experts</li>
+                <li>Trading discussions</li>
+            </ul>
+            <button class="cta-button" onclick="closePopup('telegramPopup')">Join Now</button>
+        </div>
+    </div>
+
+    <div id="discordPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('discordPopup')">&times;</span>
+            <h3>Discord Server</h3>
+            <p><strong>Link:</strong> discord.gg/mkgcapital</p>
+            <p><strong>Features:</strong></p>
+            <ul>
+                <li>Voice channels for live trading</li>
+                <li>Webinars and workshops</li>
+                <li>Technical analysis channels</li>
+                <li>Community support</li>
+            </ul>
+            <button class="cta-button" onclick="closePopup('discordPopup')">Join Now</button>
+        </div>
+    </div>
+
+    <div id="meetupPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('meetupPopup')">&times;</span>
+            <h3>Weekly Meetup</h3>
+            <p><strong>Day:</strong> Every Saturday</p>
+            <p><strong>Time:</strong> 19:00 WIB</p>
+            <p><strong>Platform:</strong> Zoom</p>
+            <p><strong>Agenda:</strong></p>
+            <ul>
+                <li>Market review</li>
+                <li>Strategy discussion</li>
+                <li>Q&A session</li>
+                <li>Next week outlook</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="joinCommunityPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('joinCommunityPopup')">&times;</span>
+            <h3>Gabung Komunitas</h3>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+                <li>Minimum 3 months trading experience</li>
+                <li>Basic understanding of risk management</li>
+                <li>Willingness to learn and share</li>
+            </ul>
+            <p><strong>Benefits:</strong></p>
+            <ul>
+                <li>Access to all community features</li>
+                <li>Mentorship programs</li>
+                <li>Networking opportunities</li>
+                <li>Continuous education</li>
+            </ul>
+            <button class="cta-button" onclick="closePopup('joinCommunityPopup')">Apply Now</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium - MKG CAPITAL GROUP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MKG CAPITAL GROUP</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li class="nav-item"><a href="anggota.html" class="nav-link">Anggota</a></li>
+                <li class="nav-item"><a href="edukasi.html" class="nav-link">Edukasi</a></li>
+                <li class="nav-item"><a href="strategi.html" class="nav-link">Strategi</a></li>
+                <li class="nav-item"><a href="sinyal.html" class="nav-link">Sinyal</a></li>
+                <li class="nav-item"><a href="market.html" class="nav-link">Market</a></li>
+                <li class="nav-item"><a href="tools.html" class="nav-link">Tools</a></li>
+                <li class="nav-item"><a href="komunitas.html" class="nav-link">Komunitas</a></li>
+                <li class="nav-item"><a href="premium.html" class="nav-link">Premium</a></li>
+                <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                <li class="nav-item"><a href="kontak.html" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-content">
+        <h1 class="page-title">Layanan Premium</h1>
+        
+        <div class="education-content">
+            <h3>Paket Membership</h3>
+            <p>Pilih paket yang sesuai dengan kebutuhan trading Anda:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Basic</h4>
+                    <p><strong>Harga:</strong> Rp 299.000/bulan</p>
+                    <p>✅ Sinyal Trading Harian</p>
+                    <p>✅ Market Updates</p>
+                    <p>✅ Basic Community Access</p>
+                    <p>❌ Personal Coaching</p>
+                    <p>❌ Advanced Tools</p>
+                    <button onclick="showPopup('basicPlanPopup')">Pilih Plan</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Pro</h4>
+                    <p><strong>Harga:</strong> Rp 699.000/bulan</p>
+                    <p>✅ Semua fitur Basic</p>
+                    <p>✅ Sinyal Real-time</p>
+                    <p>✅ Personal Coaching</p>
+                    <p>✅ Advanced Tools</p>
+                    <p>✅ Priority Support</p>
+                    <button onclick="showPopup('proPlanPopup')">Pilih Plan</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>VIP</h4>
+                    <p><strong>Harga:</strong> Rp 1.499.000/bulan</p>
+                    <p>✅ Semua fitur Pro</p>
+                    <p>✅ 1-on-1 Mentorship</p>
+                    <p>✅ Custom Strategies</p>
+                    <p>✅ Exclusive Webinars</p>
+                    <p>✅ 24/7 Direct Support</p>
+                    <button onclick="showPopup('vipPlanPopup')">Pilih Plan</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-content">
+            <h3>Fitur Premium</h3>
+            <p>Akses eksklusif untuk member premium:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Expert Advisor</h4>
+                    <p>Custom trading algorithms</p>
+                    <p>Backtested strategies</p>
+                    <button onclick="showPopup('eaPopup')">Detail</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Private Signals</h4>
+                    <p>High-probability signals</p>
+                    <p>Real-time alerts</p>
+                    <button onclick="showPopup('privateSignalsPopup')">Detail</button>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Coaching</h4>
+                    <p>Personal mentorship</p>
+                    <p>Performance review</p>
+                    <button onclick="showPopup('coachingPopup')">Detail</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="education-content">
+            <h3>Testimoni Member Premium</h3>
+            <p>Hasil yang dicapai member premium kami:</p>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>Andi - Pro Member</h4>
+                    <p>"ROI: 45% dalam 3 bulan"</p>
+                    <p>"Support mentor sangat helpful"</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Dewi - VIP Member</h4>
+                    <p>"Consistent 20% monthly profit"</p>
+                    <p>"Strategi yang diajarkan sangat profitable"</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>Raka - Basic Member</h4>
+                    <p>"Mulai profit sejak bulan pertama"</p>
+                    <p>"Sinyal akurat dan timely"</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-3">
+            <button class="cta-button" onclick="showPopup('paymentPopup')">Daftar Sekarang</button>
+        </div>
+    </main>
+
+    <!-- Premium Popups -->
+    <div id="basicPlanPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('basicPlanPopup')">&times;</span>
+            <h3>Basic Plan - Rp 299.000/bulan</h3>
+            <p><strong>Includes:</strong></p>
+            <ul>
+                <li>5-7 sinyal harian</li>
+                <li>Market analysis updates</li>
+                <li>Basic community access</li>
+                <li>Email support</li>
+            </ul>
+            <p><strong>Best for:</strong> Beginner traders</p>
+            <button class="cta-button" onclick="showPopup('paymentPopup')">Subscribe</button>
+        </div>
+    </div>
+
+    <div id="proPlanPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('proPlanPopup')">&times;</span>
+            <h3>Pro Plan - Rp 699.000/bulan</h3>
+            <p><strong>Includes:</strong></p>
+            <ul>
+                <li>10-15 sinyal real-time</li>
+                <li>Personal coaching sessions</li>
+                <li>Advanced trading tools</li>
+                <li>Priority support</li>
+                <li>Full community access</li>
+            </ul>
+            <p><strong>Best for:</strong> Intermediate traders</p>
+            <button class="cta-button" onclick="showPopup('paymentPopup')">Subscribe</button>
+        </div>
+    </div>
+
+    <div id="vipPlanPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('vipPlanPopup')">&times;</span>
+            <h3>VIP Plan - Rp 1.499.000/bulan</h3>
+            <p><strong>Includes:</strong></p>
+            <ul>
+                <li>Unlimited real-time signals</li>
+                <li>1-on-1 mentorship</li>
+                <li>Custom strategy development</li>
+                <li>Exclusive webinars</li>
+                <li>24/7 direct support</li>
+                <li>All advanced tools</li>
+            </ul>
+            <p><strong>Best for:</strong> Serious traders</p>
+            <button class="cta-button" onclick="showPopup('paymentPopup')">Subscribe</button>
+        </div>
+    </div>
+
+    <div id="paymentPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('paymentPopup')">&times;</span>
+            <h3>Pembayaran</h3>
+            <p><strong>Metode Pembayaran:</strong></p>
+            <ul>
+                <li>Bank Transfer (BCA, BNI, Mandiri)</li>
+                <li>E-Wallet (Gopay, OVO, Dana)</li>
+                <li>Credit Card</li>
+                <li>Crypto (BTC, ETH, USDT)</li>
+            </ul>
+            <p><strong>Contact:</strong> payment@mkgcapitalgroup.com</p>
+            <p><strong>Support:</strong> +62 811 2222 333</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 MKG CAPITAL GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
